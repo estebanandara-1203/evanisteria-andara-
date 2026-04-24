@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+  font-size: 30px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(0,0,0,0.8);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: rgba(0,0,0,0.8);
+  margin-top: 40px;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(30px);} 
+  to {opacity: 1; transform: translateY(0);} 
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" alt="Logo Evanistería Andara">
+  <h1>EVANISTERÍA ANDARA</h1>
+  <p>DISEÑO • CALIDAD • DETALLE</p>
+
+  <a href="https://wa.me/573235447342" target="_blank" class="btn">
+    Cotiza por WhatsApp
+  </a>
+</header>
+
+<section>
+  <h2>Nuestros Servicios</h2>
+  <div class="servicios">
+    <div class="card">🪵 Muebles a medida</div>
+    <div class="card">🍽️ Cocinas integrales</div>
+    <div class="card">🚪 Puertas en madera</div>
+    <div class="card">🏡 Diseño personalizado</div>
+  </div>
+</section>
+
+<section>
+  <h2>Trabajos Realizados</h2>
+  <div class="galeria">
+    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85">
+    <img src="https://images.unsplash.com/photo-1582582494700-7cde5f5b2c91">
+    <img src="https://images.unsplash.com/photo-1567016549631-3c1b2d0c6e52">
+    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be">
+  </div>
+</section>
+
+<footer>
+  📍 Pasto, Colombia <br>
+  📞 323 5447342 <br><br>
+  © 2026 Evanistería Andara
+</footer>
+
+<!-- BOTÓN FLOTANTE -->
+<a href="https://wa.me/573235447342" target="_blank" class="whatsapp">
+  💬
+</a>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+window.addEventListener("scroll", () => {
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    const screen = window.innerHeight;
+
+    if(top < screen - 100){
+      sec.style.opacity = 1;
+      sec.style.transform = "translateY(0)";
+    }
+  });
+});
+</script>
+
+</body>
+</html>
